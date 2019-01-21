@@ -1,4 +1,5 @@
-`int down_read_trylock(struct rw_semaphore *sem)
+`
+int down_read_trylock(struct rw_semaphore *sem)
 {
     int ret = __down_read_trylock(sem);
 
@@ -7,4 +8,5 @@
         rwsem_set_reader_owned(sem);
     }
     return ret;
-}`
+}
+`
